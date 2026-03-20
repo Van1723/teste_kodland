@@ -1,0 +1,3 @@
+Python 3.10+
+
+# Tkinter já incluso na instalação padrão do Python
